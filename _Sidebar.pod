@@ -1,4 +1,4 @@
-<br><style type='text/css'>table.l_table { border: 0; font-family: verdana, helvetica, arial, sans-serif; font-size: 12px; } table.l_table td { padding: 2px;  } table td.no_pad { padding: 0; } h3 { font-size: 14px; padding: 3px 3px 3px 5px; margin-top: 10px; margin-bottom: 0;  } .gz_help, .gz_help a { color: #FFFFFF; font-size: 10px; font-weight: normal; text-decoration: none; background-color: #80C080; padding: 0; } </style><table cellspacing="1" cellpadding="0" border="0" class="l_table">
+1. * <br><style type='text/css'>table.l_table { border: 0; font-family: verdana, helvetica, arial, sans-serif; font-size: 12px; } table.l_table td { padding: 2px;  } table td.no_pad { padding: 0; } h3 { font-size: 14px; padding: 3px 3px 3px 5px; margin-top: 10px; margin-bottom: 0;  } .gz_help, .gz_help a { color: #FFFFFF; font-size: 10px; font-weight: normal; text-decoration: none; background-color: #80C080; padding: 0; } </style><table cellspacing="1" cellpadding="0" border="0" class="l_table">
 <tbody><tr><td colspan="2" class="no_pad"><h3>Name / Brand / Architecture</h3></td></tr>
 <tr bgcolor="#f0f0f0"><td width="33%">Manufacturer:</td><td><a href="https://www.gpuzoo.com/GPU-Leadtek/index.html">Leadtek</a></td></tr>
 <tr><td>Model:</td><td><a href="https://www.gpuzoo.com/GPU-Leadtek/WinFast_GTX_560_OC.html">WinFast GTX 560 OC</a></td></tr>
@@ -30,7 +30,7 @@
 <tr><td colspan="2" class="no_pad"><h3>Electric characteristics</h3></td></tr>
 <tr bgcolor="#f0f0f0"><td>Maximum GPU temp:</td><td id="JSc_16" class="">99°C</td></tr>
 <tr><td>Maximum power draw:</td><td id="JSc_17" class="">150 W</td></tr>
-<tr><td colspan="2" class="no_pad"><h3>Video features</h3></td></tr>
+<tr><td colspan="2" class="no_pad"><h3**__**>Video features</h3></td></tr>
 <tr bgcolor="#f0f0f0"><td>Multi-monitor:</td><td id="JSc_18" class="">Up to 3 displays</td></tr>
 <tr><td>Maximum DVI resolution:</td><td id="JSc_19" class="">2560 x 1600</td></tr>
 <tr bgcolor="#f0f0f0"><td>Maximum HDMI resolution:</td><td id="JSc_20" class="">1920 x 1200</td></tr>
